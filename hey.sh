@@ -1,5 +1,5 @@
 #!/bin/sh
-
+# pkg_add lemonbar-xft
 # Functions to fetch system data
 get_battery() {
     # apm -l returns percentage only
